@@ -12,7 +12,7 @@ Consultants will have virtual diary to keep track of their agenda and will have 
 ***
 # This wiki page includes:
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1XoN4v9bNhXG6YvLhWhfKEAneeCZIXglprYt7_U9uEiU/edit?usp=sharing)
-* Literature Review
+* [Literature Review](https://drive.google.com/open?id=1oMuU-GHEBVVJ9ydgbzDZlR_gzX1S_QJC)
 * Software Requirements Specification (SRS)
 * Website
 * Software Design Document (SDD)
