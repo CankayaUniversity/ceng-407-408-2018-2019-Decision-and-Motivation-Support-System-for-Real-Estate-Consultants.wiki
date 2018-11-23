@@ -13,7 +13,7 @@ Consultants will have virtual diary to keep track of their agenda and will have 
 # This wiki page includes:
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1XoN4v9bNhXG6YvLhWhfKEAneeCZIXglprYt7_U9uEiU/edit?usp=sharing)
 * [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/wiki/Literature-Review)
-* Software Requirements Specification (SRS)
+* [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/wiki/Software-Requirement-Specification)
 * Website
 * Software Design Document (SDD)
 * Project Report PDF
