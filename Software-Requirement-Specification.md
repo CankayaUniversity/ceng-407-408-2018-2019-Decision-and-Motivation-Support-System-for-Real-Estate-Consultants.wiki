@@ -167,9 +167,11 @@ congratulated.
 ###3.1.8 Edit Profile
 **3.1.8.1** The users will be able to change the information they provided while
 registering to the account.
+
 ###3.1.9 Moderate Settings
 **3.1.9.1** The user will be able to change the preferences of the application such as;
 Notifications On/Off
+
 ###3.1.10 Assign Task to a Buddy
 **3.1.10.1** Senior consultants will be able to assign tasks to their buddy and monitor their
 progress.
