@@ -164,7 +164,7 @@ people”.
 **3.1.7.2** If the goal is completed, the consultant or senior consultant will be
 congratulated.
 
-### 3.1.8 Edit Profile
+###3.1.8 Edit Profile
 **3.1.8.1** The users will be able to change the information they provided while
 registering to the account.
 ###3.1.9 Moderate Settings
@@ -174,7 +174,7 @@ Notifications On/Off
 **3.1.10.1** Senior consultants will be able to assign tasks to their buddy and monitor their
 progress.
 
-### 3.1.11 Complete Goal
+###3.1.11 Complete Goal
 **3.1.11.1** The consultant will be able to check and mark the task as “completed” that is
 set as a task by their buddy.
 
