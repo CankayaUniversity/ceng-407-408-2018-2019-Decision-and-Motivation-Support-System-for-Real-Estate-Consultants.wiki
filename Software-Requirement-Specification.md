@@ -120,7 +120,6 @@ functionalities they use. Each functionality is explained in the next subsection
 _Figure 2. Use Case Diagram for main functions of the Application_
 
 ### 3.1.1 Register and Login to the System
-
 **3.1.1.1** The application is available for managers, consultants and senior consultants.
 
 **3.1.1.2** The account will be verified by the code that is sent to a registering user and
@@ -137,15 +136,19 @@ password change mail is sent to the user.
 ### 3.1.2 Show Weekly/Monthly Rankings
 **3.1.2.1** The user will be able to see the ranking among all the consultants and senior
 consultants to see who profited at most.
+
 ### 3.1.3 See Motivative Quotes
 **3.1.3.1** The consultants and senior consultants will be able to see motivative quotes in order
 to increase their motivation.
+
 ### 3.1.4 Earn Badges
 **3.1.4.1** The consultants and senior consultant will be able to earn badges according to their
 performance.
+
 ### 3.1.5 Scan Contracts
 **3.1.5.1** The consultants and senior consultants will be able to scan the contracts they made
 with the lot/house owners.
+
 ### 3.1.6 Add Reminder/Event to a Calendar
 **3.1.6.1** The consultants and senior consultants will be able to set events on the desired
 date.
@@ -164,19 +167,19 @@ people”.
 **3.1.7.2** If the goal is completed, the consultant or senior consultant will be
 congratulated.
 
-###3.1.8 Edit Profile
+### 3.1.8 Edit Profile
 **3.1.8.1** The users will be able to change the information they provided while
 registering to the account.
 
-###3.1.9 Moderate Settings
+### 3.1.9 Moderate Settings
 **3.1.9.1** The user will be able to change the preferences of the application such as;
 Notifications On/Off
 
-###3.1.10 Assign Task to a Buddy
+### 3.1.10 Assign Task to a Buddy
 **3.1.10.1** Senior consultants will be able to assign tasks to their buddy and monitor their
 progress.
 
-###3.1.11 Complete Goal
+### 3.1.11 Complete Goal
 **3.1.11.1** The consultant will be able to check and mark the task as “completed” that is
 set as a task by their buddy.
 
@@ -187,6 +190,7 @@ whether on accepting or declining the applicant to help the manager.
 ### 3.1.13 Use Portfolio Analyzer
 **3.1.13.1** The portfolios will be evaluated by the application to decide whether on accepting or
 declining the portfolio to help the consultants.
+
 ## 3.2 Performance Requirements
 **3.2.1** The contract scan should be done in less than 60 seconds.
 ## 3.3 Software System Attributes
