@@ -35,6 +35,9 @@ and to increase their motivation with making decision-making process efficient w
 motivated. The users of the DMSS are real estate consultants and managers.
 
 ## 1.3 Definitions, Acronyms, and Abbreviations
+![Definitions-Acronyms-Abbreviations-Table](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/srs_figures/figure1-Definitions-Acronyms-Abbreviations-Table.png)
+
+_Definitions Acronyms Abbreviations Table_
 
 ## 1.4 Overview
 This SRS is divided into subsections. Part 2 is Overall Description of the SRS and it
@@ -56,7 +59,9 @@ There are many frames in the system to interact with different user types. In th
 current process of the project, the interfaces are not defined except login frame of the
 application, which all the user types in the system have access as in the same way. The
 interface flow diagram of login screen is shown in Figure 1.
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/srs_figures/figure2-User-Interface-Flowchart-for-Login-Screen.png)
 
+_Figure 1. User Interface Flowchart for Login Screen_
 
 In the login screen, there are email and password fields for the user to login. In the login
 frame, the user is expected to enter his email and password, then submit to login. If the email and
@@ -95,7 +100,8 @@ senior consultant in which is assigned as a buddy by a manager.
 
 **Manager:** The managers are the most authorized member of the application. They can assign
 senior consultants as a buddy to a consultant to help them for getting used to the field.
-Senior Consultants: The senior consultants are senior RE/MAX consultants. The only
+
+**Senior Consultants:** The senior consultants are senior RE/MAX consultants. The only
 difference between a consultant and a senior consultant is that a senior consultant can give
 tasks to his buddy in which is a consultant in which is assigned by the manager.
 ## 2.4 Assumptions and Dependencies
@@ -108,6 +114,10 @@ order to support functional requirements.
 ## 3.1 Functional Requirements
 Below, a use case diagram of the DMSS is shown with users of the system and main
 functionalities they use. Each functionality is explained in the next subsection.
+
+![Use Case Diagram for main functions of the Application](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/srs_figures/figure3-main-function-use-case-diagram.png)
+
+_Figure 2. Use Case Diagram for main functions of the Application_
 
 ### 3.1.1 Register and Login to the System
 
