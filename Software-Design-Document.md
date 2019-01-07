@@ -90,49 +90,4 @@ Consultants will enter their own duty to the system under the “Calendar” pag
 This part of the document will be determined and completed later.
 
 # 5. References
-S. Skripak, Fundamentals of Business. Blacksburg, VA: Virginia Tech University Libraries, 2016.
-
-Richard M. Ryan and Edward L. Deci, “Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions,” Contemporary Educational Psychology, vol. 25, no.1, pp. 54-65, 2000.
-
-K. Burton, “A Study of Motivation: How to Get Your Employees Moving,” SPEA Honors Thesis
-Spring 2012.
-
-N. Obiekwe, “Employee Motivation and Performance. Centria University of Applied Sciences,"
-2016.
-
-M. Tröndle, “Gamification - Does it lead to higher motivation?”, 2016.
-
-A. L. Negruşa, V. Toader, A. Sofică, M. F. Tutunea and R. V. Rus, “Exploring Gamification Techniques and Applications for Sustainable Tourism,” Sustainability, vol. 2015, no.7, pp. 11160-11189, 2015.
-
-M. Froling and Jonas Nabseth, “An approach on designing gamification for a mobile application,”
-2017.
-
-D. M. R. Islam and T. Mazumder, "Mobile Application and Its Global Impact," International Journal of Engineering and Technology, vol. 10, no. 06, pp. 72-78, 2010.
-
-M. A. Tornetta and P. Meeting, “REAL ESTATE SEARCH AND LOCATION”. Patent 5,032,989, 1991.
-
-E. Hromada, “Real estate valuation using data mining software,” Procedia Engineering, vol. 164, pp. 284-291,2016.
-
-F. Provost and T. Fawcett, “Data Science and Its Relationship to Big Data and Data-Driven Decision Making,” Big Data, vol. 1, 2013.
-
-R. Valverde, “A Risk Management Decision Support System for the Real Estate Industry,”
-International Journal of Information and Communication Technology Research, vol. 1.
-
-X. G. LI and Q. M. LI, “THE APPLICATION OF DATA MINING TECHNOLOGY IN REAL,” 2006.
-
-"Data Never Sleeps 6 | Domo", Domo.com, 2018. [Online]. Available: https://www.domo.com/learn/data-never-sleeps-6. [Accessed: 21- Oct- 2018].
-
-R. Hema. and N. Malik, “Data mining and business intelligence,” In Proceedings of the 4th
-National Conference. 2010
-
-Abdussalm P. K, “Data Mining for Business Intelligence,” International Journal of Engineering and Management Research (IJEMR), pp. 121-127, 2017.
-
-Fayyad, U., Piatetsky-Shapiro, G., and Smyth, P, “From data mining to knowledge discovery in databases,” AI magazine.
-
-"Automated Valuation Model - AVM", Investopedia, 2018. [Online]. Available: https://www.investopedia.com/terms/a/automated-valuation-model.asp. [Accessed: 21- Oct- 2018].
-
-"Big Data Applications in Real Estate Analysis", codeburst, 2018. [Online]. Available: https://codeburst.io/big-data-applications-in-real-estate-analysis-502accc54dc8. [Accessed: 21- Oct- 2018].
-
-"What is Scrum?", ​Scrum.org​, 2017. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 10- Dec- 2018]. 
-
 
