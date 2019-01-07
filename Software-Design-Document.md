@@ -51,9 +51,9 @@ This system is available for any types of users including the manager, consultan
 ### 2.2.2. Mobile Application
 When manager or consultant clicks the application icon, s/he is welcomed at the sign in page. If the user is not registered before, s/he must click the “Üyeliğiniz yok mu? Yeni Üyelik!?” button to create an account. After clicking that button, s/he must provide the credentials. Then, the system will send an activation code to his/her email to successful register. Other than that if the user forgets his/her password the system allows setting a new one. If none of these situations occurs which means user successfully logins the system, s/he will be redirected to the page according to his/her authorization rights.
 
-### 2.2.2.1 Consultant Mode
+### 2.2.2.1. Consultant Mode
 
-	Generally speaking, after the application activates the consultant mode, one of the functions that the consultant can do adding/updating an event. The plans may change in any time and the user must be able to change his/her plans accordingly. The, if the event is done by the consultant, s/he can mark the event as “completed”. If the conditions of any time of badges are satisfied, the consultant will earn a badge.  The other important functions that the system provides for consultants is allowing them to use the portfolio analysis. That is, when the properties of the real estate are provided by the consultant, the system will estimate a result that is related to the price of the house and how long it will take to sell that house. So that, the consultant can inference whether s/he must buy that portfolio or not. Besides that, the consultant edits his/her profile and change the preferences.
+Generally speaking, after the application activates the consultant mode, one of the functions that the consultant can do adding/updating an event. The plans may change in any time and the user must be able to change his/her plans accordingly. The, if the event is done by the consultant, s/he can mark the event as “completed”. If the conditions of any time of badges are satisfied, the consultant will earn a badge.  The other important functions that the system provides for consultants is allowing them to use the portfolio analysis. That is, when the properties of the real estate are provided by the consultant, the system will estimate a result that is related to the price of the house and how long it will take to sell that house. So that, the consultant can inference whether s/he must buy that portfolio or not. Besides that, the consultant edits his/her profile and change the preferences.
 
 ### 2.2.2.2. Manager Mode
 Managers can also edit their profiles, show rankings and use portfolio analyzer. But in addition to that, our system will form teams within the office. The team will consist of a manager and several consultants. The managers will be chosen randomly and in charge of approving the events that have been marked as “completed” by their team members. And every week, the system will refresh itself and maybe new groups will be formed with new managers. The reason behind this logic is that the consultants should not belong to just a team so that s/he can communicate with his/her colleagues.
@@ -61,7 +61,7 @@ Managers can also edit their profiles, show rankings and use portfolio analyzer.
 ### 2.2.3. Web Application
 By using web applications, the admin can now develop and operate simpler and achieve his/her objectives much faster without idling around.
 ### 2.2.3.1 Admin Mode
-	Since the data mining part of the system is being done with different kinds of models, when the admin logins to the system, s/he can keep track of the results of these models and choose the next one based on their accuracies. S/he can also insert a new row(s) to the model and update it.
+Since the data mining part of the system is being done with different kinds of models, when the admin logins to the system, s/he can keep track of the results of these models and choose the next one based on their accuracies. S/he can also insert a new row(s) to the model and update it.
 
 ### 2.2.4. Activity Diagram
 
