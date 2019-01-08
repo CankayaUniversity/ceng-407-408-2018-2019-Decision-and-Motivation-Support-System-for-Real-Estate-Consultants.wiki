@@ -69,6 +69,7 @@ In this section, functional and performance requirements and software system att
 Below, a use case diagram of the DMSS is shown with users of the system and main functionalities they use. Each functionality is explained in the next subsection.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/UseCase1-V3.png)
+
 _Figure 3. Use Case Diagram for main functions of Mobile Application_
 
 ### 3.1.1. Register and Login to the System
@@ -100,6 +101,7 @@ password change mail is sent to the user.
 Below, a use case diagram of the web module of DMSS is shown with the user of the system and the main functionalities they use. Each functionality is explained in the next subsection.
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/UseCase2-V3.png)
+
 _Figure 4. Use Case Diagram for main functions of Web Application_
 
 ### 3.2.1. Display Results
