@@ -226,6 +226,11 @@ deal with huge sets of data which is important to deduce right inferences. Lastl
 error that happens in every estimation. The data mining methods try to minimize the loss reasoned
 by prediction error. [13] Therefore, data mining techniques can handle these problems not
 completely but partially.
+The data mining process in real estate is as follows according to research:
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/lr1.png)
+
+_Figure 1. The application flow of data mining technology in the real estate industry_
 
 After defining the problem, the data that needs to be mined is determined which leads to the
 analyze key factors in Real Estate with the problem. After analyzing key factors, a model is
