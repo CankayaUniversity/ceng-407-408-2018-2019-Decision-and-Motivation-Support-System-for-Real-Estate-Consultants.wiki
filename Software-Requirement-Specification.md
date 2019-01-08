@@ -13,6 +13,9 @@ DMSS also has a web-based module which is for admin. S/he can manage the decisio
 The objective of the DMSS is to help real estate consultants with the decision-making process and to increase their motivation by making decision-making process efficient while easing getting motivated. The users of the DMSS are real estate consultants and managers.
 
 ## 1.3. Definitions, Acronyms, and Abbreviations
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/srs_glossary.png)
+
 ## 1.4. Overview
 
 This SRS is divided into subsections. Part 2 is Overall Description of the SRS and it has a general concept, user types to understand the project more specifically.
@@ -30,6 +33,10 @@ DMSS is to help real estate consultants with the decision-making process and to 
 ### 2.1.1. User Interfaces
 
 There are many frames in the system to interact with different user types. In the current process of the project, the interfaces are not defined except the login frame of the application, which all the user types in the system have access as in the same way. The interface flow diagram of the login screen is shown in Figure 2.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/flowchart.png)
+
+_Figure 2. User Interface Flow for Login Screen of DMSS_
 
 In the login screen, there are email and password fields for the user to login. In the login frame, the user is expected to enter his email and password, then submit to login. If the email and password are correct, then the home frame is opened to access the functionalities of the home frame. If the input is not correct, then the system gives an error and requests the input again. 
 If the user is not a member yet, s/he can choose “Üyeliğiniz yok mu? Yeni Üyelik!” frame, the user enters his information and registers to the system after confirmation code is entered to the system that is sent to the mail. 
@@ -61,6 +68,9 @@ In this section, functional and performance requirements and software system att
 
 Below, a use case diagram of the DMSS is shown with users of the system and main functionalities they use. Each functionality is explained in the next subsection.
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/UseCase1-V3.png)
+_Figure 3. Use Case Diagram for main functions of Mobile Application_
+
 ### 3.1.1. Register and Login to the System
 * The application is available for managers and consultants.
 * The account will be verified by the code that is sent to a registering user and asked on the next frame. If the user enters the correct verification code, the account is verified.
@@ -88,6 +98,9 @@ password change mail is sent to the user.
 * The portfolios will be evaluated by the application to decide whether on accepting or declining the portfolio to help the consultant.
 ## 3.2 Functional Requirements of Web Application
 Below, a use case diagram of the web module of DMSS is shown with the user of the system and the main functionalities they use. Each functionality is explained in the next subsection.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/UseCase2-V3.png)
+_Figure 4. Use Case Diagram for main functions of Web Application_
 
 ### 3.2.1. Display Results
 * The admin can display the statistical results such as accuracy, recall and the precision values of the existing models used for decision support.
