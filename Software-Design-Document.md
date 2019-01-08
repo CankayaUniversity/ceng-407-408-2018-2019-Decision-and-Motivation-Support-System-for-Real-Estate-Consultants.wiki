@@ -12,6 +12,8 @@ For the development, we have chosen Android Studio. Android Studio is an applica
 
 ## 1.3. Glossary
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/sdd_glossary.png)
+
 ## 1.4. Overview of Document
 The SDD is divided into subsections. Chapters and brief content of the chapters are explained below.
 Chapter 2 is the Architectural Design of System section in which the general architecture of the system is explained by the class diagrams, activity diagrams and the design elements of the system.
@@ -27,6 +29,10 @@ We are computer engineering students who are willing to learn new technologies a
 ## 2.1. System Design Approach
 During the process of this project, we decided to use scrum which is a framework within which people can address complex adaptive problems, while productively and creatively delivering products of the highest possible value[20]. To use this framework efficiently, we decided to split the development process into sprints which consist of the specific tasks. The sprint durations are in dynamic length because it is not desired to waste time on a task longer than needed. As predicted, they will last 30 days on average. When a sprint begins, the team starts to take all the responsibility and gathers up to discuss the current progress, brainstorm the solutions. When finishing the sprint, the team presents the part of a product completed to evaluate criteria in overall. Because we are developing a mobile-based system which mainly helps the real estate consultants, we always interact with the consultants. Thus, the requirements always change. It is easier to overcome the changing requirements of the customers with this development process. Because agile methodology is more communication-oriented, we have a chance to gather knowledge about the field we have a lack of experience. So, in the light of these facts, scrum/agile is suitable for our project.
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/gantt_chart.png)
+
+_Figure 5. Gantt Chart_
+
 The tasks in the Gantt Chart (Figure 5) as follows;
 In the Documentation Process, firstly literature research is done. In this process, topics and projects about our project will be investigated. The topics to investigate are mobile apps and decision support, challenges for consultants, data mining in real estate, motivation and gamification. Moreover, meetings with different real estate consultants will be arranged to analyse the needs and functions of the project. SRS and SDD documents are written. Moreover, the web page of the project is designed.
 During Sprint 1,  the database of the system will be designed and implemented. The tests will be handled to check the errors. At the end of the sprint, the essential part of the system which is database will be ready.
@@ -36,11 +42,23 @@ During Sprint 4, we will be working on Manager mode. This mode is created to man
 Lastly, we will be testing the code we wrote. Unit tests and improvements of errors will be done. During the delivery stage of the project, the project will be delivered to the real estate consultants after the supervisor’s evaluation.
 
 ### 2.1.1. Class Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/class1.png)
+
+_Figure 6. Class Diagram of Mobile Application_
+
 Figure 6 shows the class diagram of the mobile application of the system which describes the structure of the system by showing the system’s classes and relations between them. The main class of DMSS is User which defines attributes of a user in general. Manager and Consultant classes are specific types of the user which are inherited from User class. Manager and Consultant have all the attributes that User has but they have also specific attributes and functions. For example, Manager and Consultant both use functions login, register, showRankings and usePortfolioAnalysis. Moreover, Manager has a function called approveEvents which provides a manager to confirm the events that marked as completed by team members. The Team class consists of a manager and team members. The Event class is a representation of events that can be added and updated by consultants in the system. The Badge class has badgeID which is unique and the other attributes name, photoURL to identify badges in the system. The classes Event and Badge have an association relationship with the class Consultant.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/class2.png)
+
+_Figure 7. Class Diagram of Web Application_
 
 Figure 7 shows the class diagram of the web application. Although the web application is a part of the system, the class diagrams of web and mobile application are shown as separated. Admin is the user of web module of the DMSS project. Admin can use functions displayResults, updateModel and updateDataset which are explained in details in SRS document of the project. The AnalysisResult class will keep the results of data analysis which is done with different algorithms different times. Keeping analysis results will provide trackable analysis to observe improvements of the model. There is an association relationship between Admin and AnalysisResult classes.
 
 ## 2.2. Architecture Design of System
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/Modularization-V3.png)
+
 
 According to the structured modularity in Figure 8, the system consists of web part for the admin mode, mobile part for manager and consultant mode module. Each one of them has their own functionality as seen. Because our project contains a part of new technology, data mining, the admin mode has a function related to it. The admin can see the results of the models created for portfolio analysis and compare the results of them to choose which one will be next for upcoming records. When a new record comes, the admin also can update the model. We didn’t gather all the mutual functions of manager and consultants but in both manager and consultant mode, the users can show rankings, edit profile and use portfolio analyzer. While the consultant can mark the event as “completed”, the manager of the team which the consultant belongs to can check whether the event has completed by the consultant or not.
 
@@ -64,10 +82,18 @@ By using web applications, the admin can now develop and operate simpler and ach
 Since the data mining part of the system is being done with different kinds of models, when the admin logins to the system, s/he can keep track of the results of these models and choose the next one based on their accuracies. S/he can also insert a new row(s) to the model and update it.
 
 ### 2.2.4. Activity Diagram
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/Activity%20Diagram-V3.png)
+
+_Figure 9. Activity Diagram of DMSS_
 
 Figure 9 shows how the system works as an activity diagram. First of all, the users are all predefined in the database as the consultant or the manager. All users are welcomed in the login page when they click the application. After the successful login, the user is redirected to the main page that they are assigned to. For the sake of simplicity, only one of the most important functions of each user is shown in the diagram. For example, the manager can show the rankings within an interval of time. The consultant can add and save an event after giving details like deadlines and the type of the event. Meanwhile, the admin can update a property of a specific model in the web part of the system.
 
 # 3. Database Diagram
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/database.png)
+
+_Figure 10. Database Diagram of Mobile Application_
+
 This figure is a representation of the database design of DMSS. It is consists of tables that stores information in a structured way and relations between tables. The mobile application of the DMSS system has two different types of user and the main focus of the system is User. All the other tables are associated with the User table from a different perspective. The User table keeps information that defines users with their attributes such as name, surname, email etc. The userID is a unique key that is assigned to the user by the system in the registration step. The table UserType keeps user types which are shown in the User table as a foreign key. Table Event keeps all events that are created by the consultant. Like UserType the EventType table keeps types that an event can have. Table Team keeps the team information which consists of a manager and several consultants. The table Badge is storage of badge data that consists of image and name of the badge. Lastly, the GainedBadge table will keep records of badges that a user gains. 
 
 # 4. Graphical User Interface Design
@@ -79,10 +105,21 @@ The user clicks to the application. And when the login page opens, s/he must ent
 ## 4.2. Mock-ups of System
 There are many example pages consultants can see:
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/ScoreTable.png)
+
+_Figure 11. Sample Interface Design for Score Table of All Users_
+
 In the score table, the user can see the points and the rankings of the consultants. To get to this page, the user has to click on “Puan Tablosu” from the main page and gets access to the page shown in Figure 11. People who made up to first 3, are given a medal according to their place (1. Gold, 2. Silver, 3. Bronze).
 
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/Calendar.png)
+
+_Figure 12. Sample Interface Design for Calendar Page of All Consultants_
 
 All the consultants will add the events that required to be done to the calendar that is shown in Figure 12. The user can see the added events to any date and also can add new events to any given date.
+
+![](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/blob/master/figures/MainPage.png)
+
+_Figure 13. Sample Interface Design for Main Page of All Consultants_
 
 Consultants will enter their own duty to the system under the “Calendar” page. On the main page, they can see the duties that are entered into the system as shown in Figure 13. At the same time, the consultant will be able to see what needs to be done in order to reach the weekly goal at the top of the screen. The consultant can check the duty if its done and updates his/her weekly points.
 
@@ -91,3 +128,4 @@ This part of the document will be determined and completed later.
 
 # 5. References
 
+[1] "What is Scrum?", ​Scrum.org​, 2017. [Online]. Available: https://www.scrum.org/resources/what-is-scrum. [Accessed: 10- Dec- 2018]. 
