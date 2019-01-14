@@ -17,7 +17,7 @@ Consultants will have virtual diary to keep track of their agenda and will have 
 * [Website](https://dmssproject.com/)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/wiki/Software-Design-Document)
 * [Project Report PDF](https://dmssproject.com/wp-content/uploads/2019/01/project_report_v1.pdf)
-* Project Presentation PDF
+* [Project Presentation PDF](https://dmssproject.com/wp-content/uploads/2019/01/407-Presentation.pdf)
 
 ***
 # Team Members
