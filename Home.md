@@ -1,7 +1,9 @@
 ## Welcome to the ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants wiki!
 
 _Project source codes are in seperated github repositories_
+
 _Mobile Application and Server: https://github.com/duygundogdu7/DMSSProject_
+
 _Web Module: https://github.com/gozdeozcelik/reactapp_
 
 
