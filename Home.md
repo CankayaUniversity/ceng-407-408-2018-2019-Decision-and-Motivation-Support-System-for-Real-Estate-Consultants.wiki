@@ -16,9 +16,11 @@ Consultants will have virtual diary to keep track of their agenda and will have 
 * [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/wiki/Software-Requirement-Specification)
 * [Website](https://dmssproject.com/)
 * [Software Design Document (SDD)](https://github.com/CankayaUniversity/ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants/wiki/Software-Design-Document)
-* [Project Report PDF](https://dmssproject.com/wp-content/uploads/2019/01/project_report_v1.pdf)
-* [Project Presentation PDF](https://dmssproject.com/wp-content/uploads/2019/01/407-Presentation.pdf)
-
+* [Project Report-407 PDF](https://dmssproject.com/wp-content/uploads/2019/01/project_report_v1.pdf)
+* [Project Presentation-407 PDF](https://dmssproject.com/wp-content/uploads/2019/01/407-Presentation.pdf)
+* [Project Report-408 PDF](https://dmssproject.com/wp-content/uploads/2019/06/Project-Report-Vson.pdf)
+* [Project Presentation-408 PDF](https://dmssproject.com/wp-content/uploads/2019/06/408-Presentation.pdf)
+* [Project Demo Video](https://drive.google.com/file/d/1VC_PjtM8b0pq3DnfCzuWUU_t7_vx8o0N/view)
 ***
 # Team Members
 * Duygu GÜNDOĞDU
