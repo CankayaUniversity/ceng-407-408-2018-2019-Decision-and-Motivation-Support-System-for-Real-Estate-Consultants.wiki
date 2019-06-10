@@ -1,4 +1,10 @@
 ## Welcome to the ceng-407-408-Decision-and-Motivation-Support-System-for-Real-Estate-Consultants wiki!
+
+_Project source codes are in seperated github repositories_
+_Mobile Application and Server: https://github.com/duygundogdu7/DMSSProject_
+_Web Module: https://github.com/gozdeozcelik/reactapp_
+
+
 # Project Description
 
 Real Estate Consultants who work for a company independently face several motivational and operational challenges. As they have free working hours and not forced to work at certain time periods they easily loose their motivation. Moreover, they have difficulty in deciding on accepting or rejecting a new portfolio for better profit. 
